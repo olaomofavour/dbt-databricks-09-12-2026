@@ -1,0 +1,9 @@
+sources:
+  - name : jobs
+    database : raw
+    schema : jobs
+    tables:
+      - name : raw_job_postings
+        description : One row per job posting, with all the details about the job.
+      - name : raw_job_skills
+        description : One row per job skill, with all the details about the skill.
